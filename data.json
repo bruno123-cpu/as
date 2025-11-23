@@ -1,0 +1,285 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem da web, essencial para criar interatividade em sites.",
+    "ano_surgimento": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descricao": "O Python é uma linguagem versátil, popular em ciência de dados, IA e desenvolvimento web.",
+    "ano_surgimento": "1991",
+    "link": "https://docs.python.org/pt-br/3/"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem robusta, muito usada em sistemas corporativos e aplicativos Android.",
+    "ano_surgimento": "1995",
+    "link": "https://www.java.com/pt-BR/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# (C Sharp) é uma linguagem moderna da Microsoft, usada para aplicações Windows, web e jogos com Unity.",
+    "ano_surgimento": "2000",
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem poderosa e de alto desempenho, usada em jogos, softwares de sistema e aplicações críticas.",
+    "ano_surgimento": "1985",
+    "link": "https://isocpp.org/"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superconjunto do JavaScript que adiciona tipos, aumentando a segurança e escalabilidade de projetos.",
+    "ano_surgimento": "2012",
+    "link": "https://www.typescriptlang.org/"
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script do lado do servidor muito popular para o desenvolvimento de sites dinâmicos como o WordPress.",
+    "ano_surgimento": "1995",
+    "link": "https://www.php.net/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada, tipada estaticamente, desenvolvida pelo Google, focada em performance e concorrência.",
+    "ano_surgimento": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "sistemas",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança e performance, garantindo segurança de memória sem garbage collector.",
+    "ano_surgimento": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "programação de sistemas",
+      "performance",
+      "segurança de memória"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e pragmática, oficialmente suportada pelo Google para o desenvolvimento Android.",
+    "ano_surgimento": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "multiplataforma",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua facilidade de aprendizado e integração.",
+    "ano_surgimento": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "interface de usuário",
+      "SPA"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca declarativa e eficiente para construir interfaces de usuário baseadas em componentes.",
+    "ano_surgimento": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI/UX",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework de React que permite renderização do lado do servidor (SSR) e geração de sites estáticos, focado em performance.",
+    "ano_surgimento": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "fullstack",
+      "renderização do servidor",
+      "desenvolvimento web"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional (RDBMS) de código aberto, conhecido por sua robustez e conformidade com padrões.",
+    "ano_surgimento": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "código aberto",
+      "persistencia de dados"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, projetado para escalabilidade e desenvolvimento de aplicações modernas.",
+    "ano_surgimento": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados em memória, open-source, usado como cache, broker de mensagens e armazenamento de chave-valor.",
+    "ano_surgimento": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "em memória",
+      "chave-valor"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres, garantindo ambientes isolados e portáveis.",
+    "ano_surgimento": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "devops",
+      "ferramenta",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de contêineres open-source, usado para automatizar a implantação, escalonamento e gerenciamento de aplicações.",
+    "ano_surgimento": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "contêineres",
+      "cloud computing"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir e provisionar infraestrutura usando uma sintaxe declarativa.",
+    "ano_surgimento": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "iac",
+      "devops",
+      "cloud computing",
+      "provisionamento"
+    ]
+  },
+  {
+    "nome": "NestJS",
+    "descricao": "Framework progressivo para a construção de aplicações backend eficientes e escaláveis, baseado em Node.js e inspirado em Angular.",
+    "ano_surgimento": "2017",
+    "link": "https://nestjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "nodejs",
+      "arquitetura"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework baseado em Java que simplifica a criação de aplicações Spring independentes e prontas para produção.",
+    "ano_surgimento": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "ecossistema java",
+      "microserviços"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs, oferecendo uma alternativa ao REST, permitindo que o cliente solicite apenas os dados necessários.",
+    "ano_surgimento": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "linguagem de consulta",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Framework CSS de primeira utilidade que permite construir designs rapidamente usando classes de baixo nível diretamente no markup.",
+    "ano_surgimento": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "frontend",
+      "css",
+      "framework",
+      "design system"
+    ]
+  },
+  {
+    "nome": "Vite",
+    "descricao": "Ferramenta de construção e servidor de desenvolvimento frontend que melhora drasticamente a experiência do desenvolvedor.",
+    "ano_surgimento": "2020",
+    "link": "https://vitejs.dev/",
+    "tags": [
+      "ferramenta",
+      "frontend",
+      "build tool",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Framework para gerenciamento de projetos de desenvolvimento de software, focado em entregas incrementais e iterações curtas (Sprints).",
+    "ano_surgimento": "1995",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "agile",
+      "gerenciamento de projetos",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "nome": "Amazon Web Services (AWS)",
+    "descricao": "Plataforma de computação em nuvem que oferece uma vasta gama de serviços de infraestrutura e aplicação.",
+    "ano_surgimento": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "cloud computing",
+      "plataforma",
+      "infraestrutura",
+      "serviços web"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída de alta performance, usada para pipelines de dados em tempo real e mensageria.",
+    "ano_surgimento": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming de dados",
+      "mensageria",
+      "backend",
+      "big data",
+      "distribuido"
+    ]
+  }
+]
